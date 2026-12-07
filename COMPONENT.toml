@@ -7,6 +7,6 @@ upstream_inspirations = ['https://github.com/linuxmint/warpinator']
 
 [consolidation]
 status = "consolidated"
-into = "SigmaOS-samba"
+into = "SigmaOS-file-manager"
 date = "2026-12-07"
 note = "Thin scaffold/placeholder consolidated into SigmaOS-samba (working implementation); repo archived (reversible via unarchive)."
