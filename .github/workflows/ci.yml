@@ -13,5 +13,5 @@ jobs:
           python-version: '3.11'
       - name: Build
         run: python -m compileall -q src
-      - name: Test (FIRST: fast, isolated, repeatable, self-validating, timely)
+      - name: "Test (FIRST: fast, isolated, repeatable, self-validating, timely)"
         run: python -m unittest discover -s tests -v
