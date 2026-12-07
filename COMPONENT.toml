@@ -4,3 +4,9 @@ tier = 3
 description = "Warpinator-style LAN send/receive"
 contracts = ['lan-fileshare', 'zeroconf-peer-discovery', 'file-transfer-daemon']
 upstream_inspirations = ['https://github.com/linuxmint/warpinator']
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-samba"
+date = "2026-12-07"
+note = "Thin scaffold/placeholder consolidated into SigmaOS-samba (working implementation); repo archived (reversible via unarchive)."
