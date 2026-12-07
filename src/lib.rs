@@ -11,7 +11,9 @@ pub struct LanFileshareDaemon {
 }
 
 impl LanFileshareDaemon {
-    pub fn new() -> Self { Self { peers: Vec::new() } }
+    pub fn new() -> Self {
+        Self { peers: Vec::new() }
+    }
     pub fn add_peer(&mut self, host: &str, ip: &str, port: u16) {
         self.peers.push(PeerNode {
             hostname: host.into(),
@@ -19,7 +21,9 @@ impl LanFileshareDaemon {
             port,
         });
     }
-    pub fn peer_count(&self) -> usize { self.peers.len() }
+    pub fn peer_count(&self) -> usize {
+        self.peers.len()
+    }
     pub fn find_peer(&self, host: &str) -> Option<&PeerNode> {
         self.peers.iter().find(|p| p.hostname == host)
     }
