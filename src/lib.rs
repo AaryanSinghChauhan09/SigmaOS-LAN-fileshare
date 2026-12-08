@@ -103,10 +103,7 @@ pub fn parse_smb(text: &str) -> Vec<Share> {
         shares.push(s);
     }
     // apply global defaults for guest access if "map to guest" set
-    if globals
-        .get("map to guest")
-        .map_or(false, |v| v == "Bad User")
-    {
+    if globals.get("map to guest").is_some_and(|v| v == "Bad User") {
         for s in &mut shares {
             if s.guest_ok && s.valid_users.is_empty() {
                 s.findings
@@ -168,7 +165,7 @@ pub fn parse_exports(text: &str) -> Vec<Share> {
                         let (k, v) = o.split_once('=').unwrap_or((o, ""));
                         s.options.insert(k.to_string(), v.to_string());
                         match k {
-                            "ro" => s.read_only = true,
+                            "ro" => {} // ro is default; rw anywhere makes share writable
                             "rw" => s.read_only = false,
                             "no_root_squash" => s
                                 .findings

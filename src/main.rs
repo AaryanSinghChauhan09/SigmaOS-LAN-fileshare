@@ -1,4 +1,4 @@
-use lan_fileshare::*;
+use sigmaos_lan_fileshare::*;
 use std::path::Path;
 
 fn main() {
