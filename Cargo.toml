@@ -6,3 +6,7 @@ license = "GPL-3.0-or-later"
 description = "SigmaOS LAN-fileshare component"
 
 [dependencies]
+
+[[bin]]
+name = "sigmaos-lan-fileshare"
+path = "src/main.rs"
