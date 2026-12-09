@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-LAN-fileshare
 - **Description:** Warpinator-style LAN send/receive
-- **Implementation:** Rust crate — 1 source file(s), ~47 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~271 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** consolidation: repoint canonical to SigmaOS-file-manager per CONSOLIDATION.toml suite plan (24 hours ago)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** Implement lan-fileshare (smb.conf + exports parser) (25 minutes ago)
+- **Working tree:** clean
 
 ## Connection status
 
@@ -25,7 +25,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## AI agent rules for future development
 
-Inspired by: SigmaOS fleet conventions (distro-grade engineering discipline)
+Inspired by: Inspired by Samba testparm and exportfs conventions. use std::collections::BTreeMap
 
 Fleet-wide rules (apply to every change in this repo):
 
