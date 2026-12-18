@@ -1,9 +1,11 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
+#![deny(clippy::all)]
 //! SigmaOS-LAN-fileshare — SMB/NFS share inventory and audit.
 //!
 //! Parses smb.conf (INI sections + includes) and /etc/exports
 //! (NFS export lines). Reports shares, access flags, and
 //! security findings (guest access, world-writable).
-//! Inspired by Samba testparm and exportfs conventions.
 
 use std::collections::BTreeMap;
 use std::path::Path;
