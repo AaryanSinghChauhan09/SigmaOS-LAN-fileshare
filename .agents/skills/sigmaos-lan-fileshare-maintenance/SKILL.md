@@ -1,6 +1,6 @@
 ---
 name: sigmaos-lan-fileshare-maintenance
-description: Maintain SigmaOS-LAN-fileshare (system): Warpinator-style LAN send/receive
+description: "Maintain SigmaOS-LAN-fileshare (system): Warpinator-style LAN send/receive"
 ---
 
 # SigmaOS-LAN-fileshare Maintenance & Parity Skill
