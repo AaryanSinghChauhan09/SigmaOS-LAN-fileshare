@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 2 source file(s), ~273 non-empty LOC
 - **Tests:** none detected
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-file-manager`
+
+Thin scaffold/placeholder consolidated into SigmaOS-samba (working implementation); repo archived (reversible via unarchive).
+
 ## Build & Test
 
 ```sh
