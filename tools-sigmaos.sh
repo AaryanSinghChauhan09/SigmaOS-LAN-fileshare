@@ -6,6 +6,7 @@
 set -eu
 cmd="${1:-info}"
 here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+root=$(dirname "$here")
 manifest="$here/COMPONENT.toml"
 
 have_cargo() { [ -f "$here/Cargo.toml" ]; }
