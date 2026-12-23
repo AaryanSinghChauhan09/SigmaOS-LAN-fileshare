@@ -5,7 +5,7 @@ description = "Warpinator-style LAN send/receive"
 language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['lan-fileshare', 'zeroconf-peer-discovery', 'file-transfer-daemon']
-upstream_inspirations = ['https://github.com/linuxmint/warpinator']
+upstream = ["https://github.com/linuxmint/warpinator"]
 
 [consolidation]
 status = "consolidated"
