@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 2 source file(s), ~273 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** chore(manifest): rename upstream_inspirations to canonical upstream field (2026-12-23)
+- **Last commit:** docs: sync component descriptions and repository metadata (2026-12-24)
 - **Working tree:** clean
 
 ## Connection status
